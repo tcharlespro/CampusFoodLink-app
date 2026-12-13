@@ -1,6 +1,3 @@
-import customtkinter as ctk
-from tkinter import messagebox
-
 # 1. Mock "backend" data and logic (no real accounts)
 
 MAX_ATTEMPTS = 3          # how many wrong passwords are allowed before login is locked
